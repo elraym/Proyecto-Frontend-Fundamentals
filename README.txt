@@ -1,3 +1,3 @@
-Trabajo proyecto final Frondend Fundamentals
+Trabajo proyecto final Frontend Fundamentals
 Raymundo Madrid Niebla
 El proyecto se encuentra en esta liga: 
